@@ -1,12 +1,12 @@
 ## Hi, I'm Roy 👋
 
-I'm a Home Assistant enthusiast from the Netherlands. What started with a single smart plug has grown into a home that quietly takes care of itself: lights that follow the sun, heating that knows when I'm home, a doorbell that recognises familiar faces, and dashboards that tell me what's really going on in and around the house. :)
+I'm a Home Assistant enthusiast from the Netherlands. What started with a single smart plug has grown into a home that quietly takes care of itself: lights that follow the sun, heating that knows when I'm home, a doorbell that recognises familiar faces, and dashboards that tell me what's really going on in and around the house. :slightly_smiling_face:
 
 ### 🏡 Why open source
 
 I love open source because you can see exactly how it works. Nothing is hidden, nobody is collecting your data in the background, and nothing is quietly being sold on. Too many smart home products only work through a cloud that turns your life at home into someone else's business model. I'd rather build things that run locally, respect your privacy and stay yours, even when a company changes its mind.
 
-That's also why I share what I build. If something works well in my home, it might be useful in yours too.
+That's also why I share what I build. If something works well in my home, it might be useful in yours too. 😊
 
 ### 🛠️ What I build
 
@@ -59,6 +59,6 @@ Most of these are on their way to the Home Assistant Marketplace.
 
 ### 💬 Say hi
 
-Found a bug, have an idea, or just want to share how you use one of my projects? Open an issue or start a discussion in the repository. I'm curious!
+Found a bug, have an idea, or just want to share how you use one of my projects? Open an issue or start a discussion in the repository. I'm curious! :smile:
 
 ⭐ If one of my projects makes your home a little smarter, a star on GitHub is much appreciated. It helps other people find it, and it keeps me motivated to keep building.
