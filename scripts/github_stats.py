@@ -313,7 +313,7 @@ def overview_svg(theme: str, s: dict) -> str:
         )
         y += 22
     parts.append(
-        f'<text x="24" y="{HEIGHT - 12}" class="muted">Public activity only · updated {s["generated"][:10]}</text>'
+        f'<text x="24" y="{HEIGHT - 12}" class="muted">Public data only, as on my GitHub profile · updated {s["generated"][:10]}</text>'
     )
     desc = "; ".join(f"{label}: {value}" for _, label, value in rows)
     return card(theme, "GitHub stats", desc, "\n".join(parts))
