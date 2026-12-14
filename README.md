@@ -55,7 +55,7 @@ Most of these are on their way to the Home Assistant Marketplace.
 </picture>
 </p>
 
-<sub>Public data only, the same numbers GitHub shows on my profile. The cards are rendered every day by a GitHub Action in this repository, no external service involved.</sub>
+<sub>Public data only. The cards are rendered every day by a GitHub Action in this repository, no external service involved.</sub>
 
 ### 💬 Say hi
 
