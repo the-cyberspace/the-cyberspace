@@ -1,0 +1,54 @@
+name: Profile stats
+
+# Renders the stats cards and the contribution snake for the profile README
+# and publishes them to the "output" branch. Uses the built-in GITHUB_TOKEN
+# only, so it counts public activity only.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/github_stats.py
+      - .github/workflows/profile-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Render stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/github_stats.py "${{ github.repository_owner }}" dist
+
+      - name: Render contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#36414C&color_dots=#EBEEF1,#C3DCD8,#8FBDB6,#5A9A92,#357670
+            dist/snake-dark.svg?color_snake=#CDD4DB&color_dots=#161B22,#1F3A38,#2E5F5A,#4F8F87,#86BEB6
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+          commit_message: "Update profile stats"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
