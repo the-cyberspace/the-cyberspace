@@ -1,6 +1,6 @@
 ## Hi, I'm Roy 👋
 
-I'm a Home Assistant enthusiast from the Netherlands. What started with a single smart plug has grown into a home that quietly takes care of itself: lights that follow the sun, heating that knows when I'm home, a doorbell that recognises familiar faces, and dashboards that tell me what's really going on in and around the house.
+I'm a Home Assistant enthusiast from the Netherlands. What started with a single smart plug has grown into a home that quietly takes care of itself: lights that follow the sun, heating that knows when I'm home, a doorbell that recognises familiar faces, and dashboards that tell me what's really going on in and around the house. :)
 
 ### 🏡 Why open source
 
