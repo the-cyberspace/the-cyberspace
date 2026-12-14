@@ -13,7 +13,8 @@ That's also why I share what I build. If something works well in my home, it mig
 | Project | What it does |
 |---|---|
 | ☀️ [**Sun & Shadow card**](https://github.com/the-cyberspace/sun-shadow-card) | 3D sun and shadow view, shadow map, day chart and sun calendar for any address in the Netherlands. [Try the live demo](https://the-cyberspace.github.io/sun-shadow-card/). |
-| 🌦️ [**Ensemble plume**](https://github.com/the-cyberspace/ha-ensemble-plume) | The ECMWF weather ensemble (51 members) in Home Assistant, with a bundled card. [Try the live demo](https://the-cyberspace.github.io/ha-ensemble-plume/). |
+| 🌦️ [**Ensemble plume**](https://github.com/the-cyberspace/ha-ensemble-plume) | The ECMWF weather ensemble (51 members) in Home Assistant: daily chances of rain, frost, snow and storm, and a Dunkelflaute forecast. |
+| 📈 [**Ensemble plume card**](https://github.com/the-cyberspace/ensemble-plume-card) | Fan charts, a day strip and a table for the Ensemble plume integration. [Try the live demo](https://the-cyberspace.github.io/ensemble-plume-card/). |
 | 🏘️ [**Huis & buurt NL**](https://github.com/the-cyberspace/huis-en-buurt-nl) | Your home and neighbourhood from Dutch open data (BAG, CBS, PDOK, 3DBAG). |
 | 🧭 [**Valhalla Travel Time**](https://github.com/the-cyberspace/valhalla-travel-time) | Travel time sensors from your own self-hosted Valhalla routing server, no cloud and no API key. |
 | 🔌 [**Open koppelingen**](https://github.com/the-cyberspace/open-koppelingen) | Proposals and examples for open APIs, so smart homes can talk to the services we use every day. |
