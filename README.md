@@ -10,16 +10,31 @@ That's also why I share what I build. If something works well in my home, it mig
 
 ### 🛠️ What I build
 
-| Project | What it does |
-|---|---|
-| ☀️ [**Sun & Shadow card**](https://github.com/the-cyberspace/sun-shadow-card) | 3D sun and shadow view, shadow map, day chart and sun calendar for any address in the Netherlands. [Try the live demo](https://the-cyberspace.github.io/sun-shadow-card/). |
-| 🌦️ [**Ensemble plume**](https://github.com/the-cyberspace/ha-ensemble-plume) | The ECMWF weather ensemble (51 members) in Home Assistant: daily chances of rain, frost, snow and storm, and a Dunkelflaute forecast. |
-| 📈 [**Ensemble plume card**](https://github.com/the-cyberspace/ensemble-plume-card) | Fan charts, a day strip and a table for the Ensemble plume integration. [Try the live demo](https://the-cyberspace.github.io/ensemble-plume-card/). |
-| 🏘️ [**Huis & buurt NL**](https://github.com/the-cyberspace/huis-en-buurt-nl) | Your home and neighbourhood from Dutch open data (BAG, CBS, PDOK, 3DBAG). |
-| 🧭 [**Valhalla Travel Time**](https://github.com/the-cyberspace/valhalla-travel-time) | Travel time sensors from your own self-hosted Valhalla routing server, no cloud and no API key. |
-| 🔌 [**Open koppelingen**](https://github.com/the-cyberspace/open-koppelingen) | Proposals and examples for open APIs, so smart homes can talk to the services we use every day. |
+All projects share one calm style: line icons with one muted colour each, Home Assistant theme colours, light and dark mode, and demo data only in screenshots.
 
-Most of these are on their way to the Home Assistant Marketplace.
+#### Dashboard cards
+
+| | Project | What it does | Status |
+|---|---|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/sun-shadow-card/main/docs/images/icon-dark.png"><img src="https://raw.githubusercontent.com/the-cyberspace/sun-shadow-card/main/docs/images/icon-light.png" alt="Sun & Shadow card icon" width="40" height="40"></picture> | [**Sun & Shadow card**](https://github.com/the-cyberspace/sun-shadow-card) | 3D sun and shadow view, shadow map, day chart and sun calendar for any address in the Netherlands. [Live demo](https://the-cyberspace.github.io/sun-shadow-card/) | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/sun-shadow-card?label=release&color=8A949E)](https://github.com/the-cyberspace/sun-shadow-card/releases/latest)<br>[![Marketplace: pending approval](https://img.shields.io/badge/Marketplace-pending%20approval-8A949E)](https://github.com/hacs/default/pull/16317) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/ensemble-plume-card/main/docs/images/icon-dark.png"><img src="https://raw.githubusercontent.com/the-cyberspace/ensemble-plume-card/main/docs/images/icon-light.png" alt="Ensemble plume card icon" width="40" height="40"></picture> | [**Ensemble plume card**](https://github.com/the-cyberspace/ensemble-plume-card) | Fan charts, a day strip and a table for the Ensemble plume integration. [Live demo](https://the-cyberspace.github.io/ensemble-plume-card/) | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/ensemble-plume-card?label=release&color=8A949E)](https://github.com/the-cyberspace/ensemble-plume-card/releases/latest)<br>[![Marketplace: pending approval](https://img.shields.io/badge/Marketplace-pending%20approval-8A949E)](https://github.com/hacs/default/pull/16392) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/cache-stats-card/main/docs/images/icon-dark.png"><img src="https://raw.githubusercontent.com/the-cyberspace/cache-stats-card/main/docs/images/icon-light.png" alt="Cache stats card icon" width="40" height="40"></picture> | [**Cache stats card**](https://github.com/the-cyberspace/cache-stats-card) | Your Geocaching profile, yearly goal, milestones and finds per week. [Live demo](https://the-cyberspace.github.io/cache-stats-card/) | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/cache-stats-card?label=release&color=8A949E)](https://github.com/the-cyberspace/cache-stats-card/releases/latest)<br>[![Marketplace: custom repository](https://img.shields.io/badge/Marketplace-custom%20repository-8A949E)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=the-cyberspace&repository=cache-stats-card&category=plugin) |
+
+#### Integrations
+
+| | Project | What it does | Status |
+|---|---|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/ha-ensemble-plume/main/custom_components/ensemble_plume/brand/dark_icon.png"><img src="https://raw.githubusercontent.com/the-cyberspace/ha-ensemble-plume/main/custom_components/ensemble_plume/brand/icon.png" alt="Ensemble plume icon" width="40" height="40"></picture> | [**Ensemble plume**](https://github.com/the-cyberspace/ha-ensemble-plume) | The ECMWF weather ensemble (51 members): daily chances of rain, frost, snow and storm, and a Dunkelflaute forecast. | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/ha-ensemble-plume?label=release&color=8A949E)](https://github.com/the-cyberspace/ha-ensemble-plume/releases/latest)<br>[![Marketplace: pending approval](https://img.shields.io/badge/Marketplace-pending%20approval-8A949E)](https://github.com/hacs/default/pull/16339) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/huis-en-buurt-nl/main/custom_components/huis_en_buurt/brand/dark_icon.png"><img src="https://raw.githubusercontent.com/the-cyberspace/huis-en-buurt-nl/main/custom_components/huis_en_buurt/brand/icon.png" alt="Huis & buurt NL icon" width="40" height="40"></picture> | [**Huis & buurt NL**](https://github.com/the-cyberspace/huis-en-buurt-nl) | Your home and neighbourhood from Dutch open data (BAG, CBS, PDOK, 3DBAG). | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/huis-en-buurt-nl?label=release&color=8A949E)](https://github.com/the-cyberspace/huis-en-buurt-nl/releases/latest)<br>[![Marketplace: pending approval](https://img.shields.io/badge/Marketplace-pending%20approval-8A949E)](https://github.com/hacs/default/pull/16338) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-cyberspace/valhalla-travel-time/main/custom_components/valhalla_travel_time/brand/dark_icon.png"><img src="https://raw.githubusercontent.com/the-cyberspace/valhalla-travel-time/main/custom_components/valhalla_travel_time/brand/icon.png" alt="Valhalla Travel Time icon" width="40" height="40"></picture> | [**Valhalla Travel Time**](https://github.com/the-cyberspace/valhalla-travel-time) | Travel time sensors from your own self-hosted Valhalla routing server, no cloud and no API key. | [![Latest release](https://img.shields.io/github/v/release/the-cyberspace/valhalla-travel-time?label=release&color=8A949E)](https://github.com/the-cyberspace/valhalla-travel-time/releases/latest)<br>[![Marketplace: pending approval](https://img.shields.io/badge/Marketplace-pending%20approval-8A949E)](https://github.com/hacs/default/pull/16337) |
+
+#### Other
+
+| | Project | What it does | Status |
+|---|---|---|---|
+| | [**Open koppelingen**](https://github.com/the-cyberspace/open-koppelingen) | Proposals and examples for open APIs, so smart homes can talk to the services we use every day. Dutch and English. [Website](https://the-cyberspace.github.io/open-koppelingen/) | |
+
+The cards and integrations install from the Home Assistant Marketplace. "Pending approval" means they can already be added as a custom repository while the request to list them waits for review.
 
 ### 🌱 Things I care about
 
