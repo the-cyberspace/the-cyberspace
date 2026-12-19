@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-labelledby="t d">
+<title id="t">Most used languages</title>
+<desc id="d">Python: 68.6%; JavaScript: 30.8%; HTML: 0.6%</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .title { font-size: 16px; font-weight: 600; fill: #36414C; }
+  .label { font-size: 13px; fill: #36414C; }
+  .value { font-size: 13px; font-weight: 600; fill: #36414C; }
+  .muted { font-size: 11px; fill: #6A737D; }
+  .big { font-size: 24px; font-weight: 600; fill: #36414C; }
+</style>
+<rect x="0.5" y="0.5" width="399" height="249" rx="6" fill="#FFFFFF" stroke="#D8DEE4"/>
+<text x="24" y="36" class="title">Most used languages</text>
+<clipPath id="bar"><rect x="24" y="56" width="352" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="24.00" y="56" width="241.89" height="10" fill="#357670"/>
+<rect x="265.39" y="56" width="109.04" height="10" fill="#946B1E"/>
+<rect x="373.94" y="56" width="2.56" height="10" fill="#7A5C80"/>
+</g>
+<circle cx="29" cy="94" r="5" fill="#357670"/><text x="42" y="98" class="label">Python</text><text x="184" y="98" class="value" text-anchor="end">68.6%</text>
+<circle cx="29" cy="122" r="5" fill="#946B1E"/><text x="42" y="126" class="label">JavaScript</text><text x="184" y="126" class="value" text-anchor="end">30.8%</text>
+<circle cx="29" cy="150" r="5" fill="#7A5C80"/><text x="42" y="154" class="label">HTML</text><text x="184" y="154" class="value" text-anchor="end">0.6%</text>
+<text x="24" y="238" class="muted">By code size in my public, non-forked repositories</text>
+</svg>
