@@ -41,7 +41,7 @@ The cards and integrations install from the Home Assistant Marketplace. "Pending
 - 🏠 **Local first:** devices over Zigbee, Matter and Thread, no cloud required
 - 🔒 **Privacy:** your data stays in your home
 - 🇳🇱 **Open data:** making Dutch government and university data useful at home
-- 🤝 **Giving back:** bug reports, feature requests and pull requests to the projects I use
+- 🤝 **Giving back:** bug reports, feature requests and pull requests to the projects I use ([which ones](https://the-cyberspace.github.io/open-koppelingen/en/open-source/))
 
 ### 📊 GitHub stats
 
