@@ -77,4 +77,6 @@ The cards and integrations install from the Home Assistant Marketplace. "Pending
 
 Found a bug, have an idea, or just want to share how you use one of my projects? Open an issue or start a discussion in the repository. I'm curious! :smile:
 
+New ideas and extensions for any of my projects are always welcome: open a feature request in its repository.
+
 ⭐ If one of my projects makes your home a little smarter, a star on GitHub is much appreciated. It helps other people find it, and it keeps me motivated to keep building.
