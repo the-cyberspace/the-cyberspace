@@ -1,0 +1,24 @@
+{
+  "commits_year": 465,
+  "contributions_year": 1256,
+  "discussions": 30,
+  "generated": "2026-12-26T04:19:49Z",
+  "issues": 157,
+  "languages": {
+    "HTML": 6539,
+    "JavaScript": 389305,
+    "Python": 1096369
+  },
+  "merged_upstream": 31,
+  "public_repos": 13,
+  "pull_requests": 68,
+  "stars": 13,
+  "streak": {
+    "active_days_year": 61,
+    "current": 55,
+    "longest": 55,
+    "longest_end": "2026-12-26",
+    "total": 1432
+  },
+  "year": 2026
+}
